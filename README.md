@@ -106,4 +106,4 @@ npm run build
 
 ## Creator
 
-**vravok** — [vravok@gmail.com](mailto:vravok@gmail.com)
+Made by [Vincent Kovar](https://github.com/VincentKovar).
