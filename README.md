@@ -2,7 +2,7 @@
 
 An interactive 3D Wardian glass botanical conservatory built with **Three.js**, **React**, and **TypeScript**. Inside a domed brass-and-glass vessel sits a central mechanical celestial astrolabe surrounded by procedural flora, rippling water, dynamic 24-hour day/night lighting, and atmospheric weather controls.
 
-Created by **vravok** ([vravok@gmail.com](mailto:vravok@gmail.com)).
+<img width="1369" height="991" alt="Screenshot 2026-12-07 at 2 50 20 PM" src="https://github.com/user-attachments/assets/6a6e8d5f-773e-4525-8b0f-8df9245bc471" />
 
 ---
 
