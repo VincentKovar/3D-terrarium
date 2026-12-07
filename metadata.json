@@ -1,0 +1,6 @@
+{
+  "name": "Astrolabe Terrarium",
+  "description": "An interactive 3D glass botanical terrarium featuring procedural flora, a central mechanical celestial astrolabe, dynamic day/night lighting, and weather controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
